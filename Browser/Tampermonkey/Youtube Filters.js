@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         YouTube Filters
 // @namespace    http://tampermonkey.net/
-// @version      5.8
+// @version      5.9
 // @description  Youtube Filters
 // @author       You
 // @match        *://*.youtube.com/*
@@ -38,6 +38,7 @@
             "jacobjonesMONEY": 50,
             "Hafthor Bjornsson": 60,
             "burialgoods": 5,
+            "Phy The Neutrophil": 120,
         };
 
         const channelMinMinutes = {
@@ -62,6 +63,8 @@
             "Hyperborean Knowledge": 30,
             "burialgoods": 1,
             "The Onion": 1,
+            "Hafthor Bjornsson": 10,
+            "DRAGONWIZARD666": 120,
         };
 
         const channelBlockedKeywords = {
