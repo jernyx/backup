@@ -122,7 +122,6 @@ youtube.com##ytd-browse[page-subtype="home"] ytd-rich-item-renderer:has(a[href*=
 youtube.com##ytd-browse[page-subtype="home"] ytd-rich-item-renderer:has(a[href*="podcast"])
 youtube.com##ytd-browse[page-subtype="home"] ytd-rich-item-renderer:has(ytd-badge-supported-renderer[aria-label*="Members"])
 youtube.com##ytd-guide-section-renderer.style-scope.ytd-guide-renderer:nth-of-type(2) > div.style-scope.ytd-guide-section-renderer > ytd-guide-collapsible-entry-renderer.style-scope.ytd-guide-section-renderer > ytd-guide-entry-renderer.style-scope.ytd-guide-collapsible-entry-renderer:nth-of-type(1) > .yt-simple-endpoint.style-scope.ytd-guide-entry-renderer
-youtube.com##ytd-guide-section-renderer.style-scope.ytd-guide-renderer:nth-of-type(1)
 youtube.com###sections > ytd-guide-section-renderer.style-scope.ytd-guide-renderer > div.style-scope.ytd-guide-section-renderer > ytd-guide-entry-renderer.style-scope.ytd-guide-section-renderer > .yt-simple-endpoint.style-scope.ytd-guide-entry-renderer
 youtube.com###page-header .yt-spec-avatar-shapeimage
 youtube.com###page-header-banner
@@ -160,6 +159,9 @@ youtube.com##[page-subtype="search"] #channel-thumbnail
 youtube.com##[page-subtype="search"] #avatar
 youtube.com##span:has(span > div > svg > [d="M5 4.623v14.755a1.5 1.5 0 002.261 1.294l12.766-7.51L22 12.002l-1.973-1.162L7.26 3.33A1.5 1.5 0 005 4.623Zm2 13.88V5.497L18.056 12 7 18.503Z"])
 youtube.com##.ytContentMetadataViewModelMetadataRow:style(flex-wrap: wrap !important;)
+youtube.com##ytd-guide-collapsible-section-entry-renderer:has-text("More")
+youtube.com##button[aria-label="Ask"]
+youtube.com##ytd-guide-entry-renderer > #brand-rim
 
 
 
@@ -173,6 +175,7 @@ reddit.com##[data-testid="create-post"]
 reddit.com##[noun="right_rail_auth"]
 reddit.com###right-sidebar-container:has([aria-label="Related Posts Section"])
 reddit.com##div:has(shreddit-blurred-container[reason="nsfw"])
+reddit.com##[slot="footer"]
 
 
 
@@ -367,6 +370,9 @@ www.google.com##.advanced-upsell-bg
 www.google.com##[aria-describedby="promo_desc_id"]
 www.google.com##span > span:has-text("People also ask"):upward(4)
 www.google.com##[class*="adv-upsell"]
+www.google.com##div[data-ved]:has([aria-label="Open sidebar"])
+www.google.com##[data-attrid="lab/cluster/title/Images"]
+www.google.com##[role="heading"]:has([d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z"])
 gemini.google.com##[aria-label="Upgrade"]
 gemini.google.com##[href="/gems/view"]
 gemini.google.com##location-footer
@@ -412,3 +418,10 @@ instagram.com##div[role="presentation"] > div[style="cursor: pointer;"] a[href*=
 instagram.com##div[role="presentation"] > div[style="cursor: pointer;"] > div > div[dir="auto"]
 instagram.com##div:has(> a[aria-label*="reels"] img[alt*="profile picture"])
 instagram.com##a[href="/reels/"]
+instagram.com##[aria-label="Post"]
+instagram.com##span:has(a[href*="https://www.meta.ai/?"])
+instagram.com##span:has(a[href*="https://aistudio.instagram.com/?"])
+instagram.com##span:has(a[href*="https://www.whatsapp.com/?"])
+instagram.com##span:has(a[href*="https://www.threads.com/?"])
+instagram.com##span > span:has-text("See translation")
+instagram.com##div[role="group"] [style*="opacity: 1;"] span
